@@ -1,0 +1,27 @@
+# Python
+venv/
+venv
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model weights (large; auto-downloaded on first run)
+models/
+models
+sam2/checkpoints/*.pt
+
+# Inputs / outputs / regenerable caches
+original/
+masked/
+temp_frames/
+temp_frames
+
+# Compiled Swift helper (rebuild from select_english_input.swift)
+scripts/select_english_input
+
+# Local working notes (not part of the published repo)
+HANDOFF.md
+NEXT_PROMPTS.md
+
+# macOS
+.DS_Store

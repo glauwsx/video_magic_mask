@@ -1,0 +1,21 @@
+# Python deps for the video masking pipeline.
+# Tested on macOS / Apple Silicon (MPS GPU), Python 3.12.
+#
+# Install order matters: install these first, THEN install SAM 2 from the
+# vendored ./sam2 repo (it needs torch present at build time):
+#
+#   ./venv/bin/pip install -r requirements.txt
+#   ./venv/bin/pip install -e ./sam2
+#
+torch==2.13.0
+torchvision==0.28.0
+ultralytics==8.4.100
+opencv-python==5.0.0.93
+numpy==2.3.5
+tqdm==4.69.0
+# CoreML encoder path (scripts/export_coreml.py + the in-GUI CoreML encoder).
+# Optional at runtime -- the GUI falls back to PyTorch/MPS without it.
+coremltools==9.0
+# ViTMatte alpha-matting engine (v5 "Matte Finesse"). Optional at runtime --
+# the exporter falls back to the classic guided-filter matte without it.
+transformers==5.14.1
